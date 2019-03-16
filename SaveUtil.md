@@ -1,0 +1,1 @@
+A class that has a few methods for reading from a stream and writing to another
