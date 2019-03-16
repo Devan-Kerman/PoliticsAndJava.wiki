@@ -10,9 +10,9 @@ class TestClass {
    boolean woot;
 }
 ObjectBuilder<TestClass> objbuilder = new ObjectBuilder<>(TestClass.class);
-objbuilder.add("derp", 65L);
-objbuilder.add("hello", "67.43");
-objbuilder.add("yesno", 0);
-objbuilder.add("test", 4.9);
+objbuilder.add("derp", 65L); // becomes 65 (integer downcast)
+objbuilder.add("hello", "67.43"); //becomes 67.43 (Float.parseFloat())
+objbuilder.add("yesno", 0); // becomes false (0 = false, 1 = true)
+objbuilder.add("test", 4.9); // becomes 4 (integer downcast)
 TestClass instance = objbuilder.build();
 ```
