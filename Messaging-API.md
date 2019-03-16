@@ -1,0 +1,3 @@
+### Although the API does not contain any form of POST based APIs, I have provided the utilities to allow something like that
+Logging in and sending messages: [PoliticsAndJavaClient](https://github.com/Devan-Kerman/PoliticsAndJava/blob/master/src/main/java/ai/play/devtech/core/web/clients/PoliticsAndJavaClient.java)
+Webscraping: [WebAggregator](https://github.com/Devan-Kerman/PoliticsAndJava/blob/master/src/main/java/ai/play/devtech/core/web/WebAggregator.java)
