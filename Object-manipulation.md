@@ -3,10 +3,10 @@ A Map<String, Object> can represent an object, the string key being the variable
 The api revolves around the API, so it currently only has 2 date formats, the ones specified in the api, I may change it later to allow users to add what they want. Also, this requires that the object has a public, no-arg constructor, either java default, or user made, in the future, I may replace class.newInstance(), with Unsafe.allocateInstance() to bypass this, or use reflection to use the no-arg constructor, even if overriden, still debating what to use.
 ```java
 class TestClass {
-   @Psudoname("derp")
+   @DataName("derp")
    int test;
    float hello;
-   @Psudoname("yesno")
+   @DataName("yesno")
    boolean woot;
 }
 ObjectBuilder<TestClass> objbuilder = new ObjectBuilder<>(TestClass.class);
